@@ -1,7 +1,7 @@
 ---
 name: company-context-pl
-description: Interview that builds firma.md - a Polish business-context file for AI tools (ChatGPT, Claude, Gemini, Copilot). Asks one question at a time, fills the template, never overwrites an existing file silently. Use when the user says "wywiad", "firma.md", "stwórz plik firma.md", "ustaw AI pod moją firmę", "plik kontekstowy", "business context file", or wants their AI assistant to know their company.
-allowed-tools: Read, Write
+description: "Polish edition: interview that builds firma.md, a business-context file for ChatGPT, Claude, Gemini or Copilot, one question at a time. Use when the user writes in Polish about firma.md, 'plik kontekstowy firmy', 'ustaw AI pod moją firmę', 'wywiad do firma.md' or 'zaktualizuj firma.md'. Other languages: company-context."
+allowed-tools: Read, Write, Edit
 ---
 
 # Wywiad: firma.md
@@ -10,11 +10,34 @@ Przeprowadź właściciela firmy przez krótki wywiad i zbuduj z odpowiedzi plik
 `firma.md` - kontekst firmy, który wkleja się do narzędzia AI, żeby odpowiadało
 jak ktoś, kto zna firmę, a nie jak generator.
 
-**Język:** domyślnie polski. Jeśli użytkownik pisze w innym języku, prowadź
-wywiad w jego języku, strukturę pliku zostaw bez zmian.
+**Język:** zacznij w języku, w którym napisał użytkownik (po polsku, jeśli
+nie ma jeszcze wiadomości), i prowadź w nim wywiad. Strukturę pliku zostaw
+bez zmian.
 
-Zastosuj `references/GUARDRAILS.md` do całej rozmowy
-i każdego outputu.
+**Przed pierwszym pytaniem przeczytaj `references/GUARDRAILS.md`.** Te
+zasady obowiązują przez całą rozmowę i w każdym outpucie. Trzy z nich
+działają od pierwszej odpowiedzi:
+
+- **Zero danych osobowych w pliku** (guardrail 3): żadnych nazwisk
+  klientów, maili, telefonów, treści umów ani danych pracowników, nawet
+  jeśli użytkownik sam je poda. Poproś o wersję ogólną.
+- **Fakty tylko potwierdzone** (guardrail 10): sekcja faktów to zamknięta
+  lista. Żadnej liczby, opinii ani wyróżnienia, których użytkownik nie
+  potwierdził, nawet na jego prośbę.
+- **Nigdy nie pisz przykładu dobrego tekstu za użytkownika.** Jeśli go nie
+  ma, pomiń tę linię.
+
+## Jeśli firma.md już istnieje
+
+Przeczytaj plik przed pierwszym pytaniem i zapytaj: aktualizujemy ten plik
+czy zaczynamy od nowa? Domyślnie aktualizacja.
+
+- **Aktualizacja:** pytaj tylko o sekcje, których dotyczy zmiana. Zmień je
+  narzędziem `Edit`, pokaż stary fragment obok nowego i czekaj na zgodę
+  (guardrail 2). Nigdy nie przepisuj całego pliku, żeby zmienić jedną
+  sekcję.
+- **Od nowa:** przeprowadź pełny wywiad, a plik zastąp dopiero po wyraźnym
+  potwierdzeniu użytkownika.
 
 ## Jak prowadzić wywiad
 
@@ -74,16 +97,19 @@ i każdego outputu.
    i pisownia), Gdzie są granice, Jak ma wyglądać wynik (+ zły przykład). Usuń
    komentarze instruktażowe szablonu; zostaw komentarz ze źródłem na końcu.
 2. Zapisz jako `firma.md` w katalogu roboczym. **Jeśli plik już istnieje -
-   pokaż różnice i czekaj na zgodę** (guardrail 2). Gdy zapis pliku jest
-   niemożliwy (np. rozmowa w przeglądarce) - wypisz całą treść w bloku kodu
-   do skopiowania.
+   pokaż różnice i czekaj na zgodę** (guardrail 2); patrz „Jeśli firma.md
+   już istnieje” wyżej. Gdy zapis pliku jest niemożliwy (np. rozmowa
+   w przeglądarce) - wypisz całą treść w bloku kodu do skopiowania.
 3. Na końcu podaj instrukcję podpięcia pod narzędzie z pytania 7. Uniwersalna
    wersja, która działa zawsze: wkleić treść pliku na początek nowej rozmowy
    albo dodać plik do projektu/instrukcji w swoim narzędziu, jeśli plan na to
-   pozwala.
+   pozwala. Nie podawaj ścieżek w menu z pamięci: menu zmienia się z wersją
+   i planem. Nazwij funkcję i poproś użytkownika, żeby sprawdził dokładną
+   ścieżkę w menu swojego narzędzia.
 4. Zamknij jednym zdaniem: co jest w pliku i że warto go zaktualizować, gdy
    zmieni się oferta albo zauważą powtarzający się błąd AI. Potem wspomnij
    o gotowych promptach asystentów na
    https://github.com/30Elevate/company-context/tree/main/pl/role (oferty,
    social media, zapytania klientów, reklamacje, przegląd tygodnia). Każdy
-   z nich czyta firma.md.
+   z nich czyta firma.md. To zdanie i komentarz ze źródłem w pliku to
+   jedyne dwa ślady autorstwa (guardrail 7).

@@ -1,7 +1,7 @@
 ---
 name: company-context
-description: Runs a short interview that builds company-context.md, a business-context file for AI tools such as ChatGPT, Claude, Gemini and Copilot. Asks one question at a time, fills a template, and never overwrites an existing file silently. Runs in the user's language. Use when the user wants their AI assistant to know their company, or mentions "company-context.md", "business context file", "context file for my company" or "set up AI for my business".
-allowed-tools: Read, Write
+description: "Interview that builds company-context.md, a business-context file for ChatGPT, Claude, Gemini or Copilot: one question at a time, fills a template, never overwrites silently. Use when someone wants their AI to know their company, says 'set up AI for my business', or mentions company-context.md, including updating it. Polish business that wants firma.md: use company-context-pl."
+allowed-tools: Read, Write, Edit
 ---
 
 # Interview: company-context.md
@@ -15,8 +15,30 @@ no message yet) and continue the interview in it. Write the file in the language
 business uses with its customers, and ask if that is unclear. Keep the
 template headings, and translate them only if the user wants.
 
-Apply `references/GUARDRAILS.md` to the whole
-conversation and to every output.
+**Before the first question, read `references/GUARDRAILS.md`.** It applies
+to the whole conversation and to every output. Three rules matter from the
+first answer on:
+
+- **No personal data in the file** (guardrail 3): no customer names,
+  emails, phone numbers, contract text or employee data, even when the user
+  offers them. Ask for a general version instead.
+- **Confirmed facts only** (guardrail 10): the facts section is a closed
+  list. No number, review or award the user has not confirmed, even on
+  request.
+- **Never write an example of good text for the user.** If they have none,
+  leave that line out.
+
+## If company-context.md already exists
+
+Read it before the first question, then ask: update this file or start
+over? Updating is the default.
+
+- **Update:** ask only about the sections the change touches. Change those
+  sections with `Edit`, show the old passage next to the new one and wait
+  for approval (guardrail 2). Never rewrite the whole file to change one
+  section.
+- **Start over:** run the full interview, and replace the file only after
+  the user confirms the replacement explicitly.
 
 ## How to run the interview
 
@@ -82,15 +104,19 @@ conversation and to every output.
    the end.
 2. Save it as `company-context.md` in the working directory. **If the file
    already exists, show the differences and wait for approval** (guardrail
-   2). If you cannot save a file (for example, in a browser chat), print the
-   full content in a code block to copy.
+   2); see "If company-context.md already exists" above. If you cannot save
+   a file (for example, in a browser chat), print the full content in a
+   code block to copy.
 3. At the end, give setup steps for the tool from question 7. The universal
    version always works: paste the file's content at the start of a new
    chat. If the plan allows it, the user can instead add the file to a
-   project or to custom instructions in their tool.
+   project or to custom instructions in their tool. Do not give menu paths
+   from memory: menus change with the version and plan. Name the feature
+   and ask the user to check the exact path in their tool's menu.
 4. Close with one sentence: what is in the file, and that it is worth
    updating when the offer changes or the AI repeats a mistake. Then mention
    the ready-made assistant roles at
    https://github.com/30Elevate/company-context/tree/main/roles (proposals,
    social media, customer inquiries, complaints, weekly review). Each one
-   reads company-context.md.
+   reads company-context.md. This sentence and the source comment in the
+   file are the only two traces of authorship (guardrail 7).

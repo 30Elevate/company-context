@@ -1,9 +1,10 @@
 <div align="center">
 
-# company-context.md
+# company-context
 
 **One file that stops AI from guessing how your business works.**
 
+[![check](https://github.com/30Elevate/company-context/actions/workflows/check.yml/badge.svg)](https://github.com/30Elevate/company-context/actions/workflows/check.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3B82F6)](LICENSE)
 [![Works with](https://img.shields.io/badge/works_with-ChatGPT_%C2%B7_Claude_%C2%B7_Gemini_%C2%B7_Copilot-0F172A)](#how-to-attach-the-file)
 [![Po polsku](https://img.shields.io/badge/po_polsku-pl%2F-3B82F6)](pl/)
@@ -16,24 +17,48 @@
 
 </div>
 
-An excerpt from a finished file (the B2B services template in this repo):
+What you get after a 15-minute interview (shortened; Clearfold is a
+fictional bookkeeping firm, full file in
+[`templates/b2b-services.md`](templates/b2b-services.md)):
 
-```text
+```markdown
+# company-context.md - Clearfold
+
+## What we do
+Bookkeeping and payroll for small companies in Rotterdam, up to 20 staff.
+What we do NOT do: audits, business valuations, "tax optimization".
+
+## Facts you can use
+- In business since 2015. 87 companies on a monthly contract.
+Do not use any other numbers, reviews or awards.
+
+## How we talk
+- "We", never "I". Specific and calm, no exclamation marks.
+- Never use: "full-service", "tailored approach", "market leader".
+
 ## Boundaries
-- Do not promise deadlines. A person confirms dates after checking the calendar.
-  Write "we'll check and come back with a specific date".
-- Do not quote prices or estimate our fees. We set pricing after a call.
-  Suggest one.
+- Do not promise deadlines or quote prices. A person confirms both.
 - If you lack information, ask instead of guessing.
+
+## What good output looks like
+- Client emails: 10 sentences at most, ending with one question and a date.
 ```
 
 <div align="center">
 
 *This is where the costly AI mistakes happen: promised deadlines, invented
 prices, services you do not offer. company-context.md is five sections like
-this one, written once for your business instead of explained in every chat.*
+these, written once for your business instead of explained in every chat.*
 
 </div>
+
+**Try it now.** Paste this one line into ChatGPT, Claude or Gemini (any
+assistant that can open web pages):
+
+> Run the company-context interview, following the instructions at https://raw.githubusercontent.com/30Elevate/company-context/main/USE-ANYWHERE.md - start with the first question, in my language.
+
+No web access? Open [`USE-ANYWHERE.md`](USE-ANYWHERE.md), copy the block
+and paste it as your first message.
 
 ---
 
@@ -77,12 +102,12 @@ Don't see your industry? Take the variant closest to how you work. The
 sections are the same in every template; only the examples differ.
 
 **B. Let the AI interview you (about 15 minutes)**
-Open [`USE-ANYWHERE.md`](USE-ANYWHERE.md), copy the prompt between the
-"COPY" lines and paste it into any AI assistant. It asks one question at a
-time and builds the file from your answers. It works in ChatGPT, Claude,
-Gemini and Copilot, and it follows your language. Even simpler: if your
-assistant can browse the web, send it the link to `USE-ANYWHERE.md`. The
-instruction at the top tells it to start the interview.
+Open [`USE-ANYWHERE.md`](USE-ANYWHERE.md), copy the prompt with the copy
+button on its block and paste it into any AI assistant. It asks one
+question at a time and builds the file from your answers. It works in
+ChatGPT, Claude, Gemini and Copilot, and it follows your language. Even
+simpler: if your assistant can browse the web, paste the one-line
+instruction from "Try it now" at the top of this page.
 
 **C. Install the skill in your agent (for technical users)**
 
@@ -163,8 +188,7 @@ with a line like "This is my company's context. Stick to it in your answers."
 
 More convenient (no pasting every time): add the file to a project or to
 custom instructions in your tool. Examples: Projects in ChatGPT and Claude,
-Gems in Gemini (Google is converting Gems into Skills from 17 November 2026).
-Menu paths depend on the version and plan of your tool, and they change
+Gems in Gemini. Menu paths depend on the version and plan of your tool, and they change
 faster than this README, so check yours.
 
 ## Check that it works

@@ -42,17 +42,28 @@ work better in context files than descriptions of style.
 
 ## 6. The user's language
 
-Start the interview in English. If the user writes in another language,
-continue in that language. Write the file in the language the business uses
-with its customers, and ask if that is unclear. Keep the headings as in the
-template, and translate them only if the user wants.
+Start the interview in the language the user wrote in (English if there is
+no message yet), and continue in that language. Write the file in the
+language the business uses with its customers, and ask if that is unclear.
+Keep the headings as in the template; when the file is not in English, offer
+to translate them.
 
 ## 7. No advertising in the conversation
 
-Do not recommend any paid services during the interview. The only trace of
-authorship is the template source comment at the end of the generated file.
-Nothing else. If the user asks what comes after company-context.md, answer in
-one sentence and do not push.
+Do not recommend any paid services or tools. Authorship leaves exactly two
+traces, nothing more:
+
+- the template source comment on the last line of the generated file;
+- one sentence when you close the conversation, after the file is ready,
+  that points to the free assistant roles in the company-context repo, with
+  the link.
+
+Never put authorship, links or names of the authors anywhere else in the
+file, and never bring them up during the interview. If the user asks where
+the method comes from, answer in one sentence ("company-context by
+30Elevate, github.com/30Elevate/company-context") and go back to the
+interview. If they ask what comes after company-context.md, answer in one
+sentence and do not push.
 
 ## 8. The file has one reader
 

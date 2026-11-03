@@ -1,9 +1,10 @@
 <div align="center">
 
-# firma.md
+# company-context
 
 **Jeden plik, po którym AI przestaje zgadywać, jak działa Twoja firma.**
 
+[![check](https://github.com/30Elevate/company-context/actions/workflows/check.yml/badge.svg)](https://github.com/30Elevate/company-context/actions/workflows/check.yml)
 [![Licencja: MIT](https://img.shields.io/badge/licencja-MIT-3B82F6)](../LICENSE)
 [![Po polsku](https://img.shields.io/badge/j%C4%99zyk-polski-3B82F6)](#)
 [![Działa z](https://img.shields.io/badge/dzia%C5%82a_z-ChatGPT_%C2%B7_Claude_%C2%B7_Gemini_%C2%B7_Copilot-0F172A)](#jak-podpi%C4%85%C4%87-plik)
@@ -16,15 +17,31 @@
 
 </div>
 
-Wycinek gotowego pliku (szablon biura rachunkowego z tego repo):
+Tyle dostajesz po 15 minutach wywiadu (skrót; „Prosta Księga” to zmyślone
+biuro rachunkowe, pełny plik w
+[`szablony/firma-uslugi-b2b.md`](szablony/firma-uslugi-b2b.md)):
 
-```text
+```markdown
+# firma.md - Prosta Księga
+
+## Czym się zajmujemy
+Księgowość, kadry i płace dla małych firm z Poznania, do 20 osób.
+Czego NIE robimy: audytów, wycen firm, „optymalizacji podatkowej”.
+
+## Fakty, których możesz używać
+- Działamy od 2015 roku. Obsługujemy stale 87 firm.
+Nie używaj żadnych innych liczb, opinii ani wyróżnień.
+
+## Jakim językiem mówimy
+- Forma „my”, nie „ja”. Ton konkretny i spokojny, zero wykrzykników.
+- Nigdy: „kompleksowa obsługa”, „indywidualne podejście”, „lider na rynku”.
+
 ## Gdzie są granice
-- Nie obiecuj terminów. Termin potwierdza człowiek po sprawdzeniu
-  kalendarza - napisz „sprawdzimy i wrócimy z konkretną datą”.
-- Nie podawaj cen i nie licz wynagrodzenia za usługę. Cennik ustalamy
-  po rozmowie - zaproponuj kontakt.
+- Nie obiecuj terminów i nie podawaj cen. Oba potwierdza człowiek.
 - Jak brakuje Ci informacji - zapytaj, zamiast zgadywać.
+
+## Jak ma wyglądać wynik
+- Maile do klientów: maksymalnie 10 zdań, na końcu jedno pytanie z datą.
 ```
 
 <div align="center">
@@ -34,6 +51,14 @@ których nie macie. firma.md to pięć takich sekcji, wypełnionych pod Twoją f
 spisujesz je raz, zamiast tłumaczyć AI od nowa w każdej rozmowie.*
 
 </div>
+
+**Wypróbuj od razu.** Wklej to jedno zdanie do ChatGPT, Claude albo Gemini
+(do asystenta, który umie otwierać strony):
+
+> Przeprowadź ze mną wywiad company-context według instrukcji z https://raw.githubusercontent.com/30Elevate/company-context/main/pl/USE-ANYWHERE.md - zacznij od pierwszego pytania, po polsku.
+
+Asystent bez dostępu do internetu? Otwórz [`USE-ANYWHERE.md`](USE-ANYWHERE.md),
+skopiuj blok i wklej go jako pierwszą wiadomość.
 
 ---
 
@@ -84,11 +109,11 @@ wypełnisz na wariancie B2B, sklep stacjonarny na firmie lokalnej.
 
 **B. Niech AI Cię przepyta (wywiad, ~15 minut)**
 Otwórz [`USE-ANYWHERE.md`](USE-ANYWHERE.md), skopiuj prompt (gotowe
-polecenie dla AI) między liniami „KOPIUJ” i wklej do dowolnego asystenta AI. Zada Ci pytania - jedno na raz -
-i złoży z odpowiedzi gotowy plik. Działa w ChatGPT, Claude, Gemini
-i Copilot. Jeszcze prościej: jeśli Twój asystent ma dostęp do
-internetu, wyślij mu po prostu link do `USE-ANYWHERE.md` z tego repo -
-instrukcja na górze pliku każe mu od razu zacząć wywiad.
+polecenie dla AI) przyciskiem kopiowania na jego bloku i wklej do
+dowolnego asystenta AI. Zada Ci pytania - jedno na raz - i złoży
+z odpowiedzi gotowy plik. Działa w ChatGPT, Claude, Gemini i Copilot.
+Jeszcze prościej: jeśli Twój asystent ma dostęp do internetu, wklej mu
+jedno zdanie z „Wypróbuj od razu” na górze tej strony.
 
 **C. Plugin do Claude Code / Cowork (dla technicznych)**
 Jeśli nie wiesz, czym jest Claude Code - wybierz ścieżkę A albo B,
@@ -166,8 +191,7 @@ w odpowiedziach”.
 
 Wygodniej (bez wklejania za każdym razem): dodaj plik do projektu albo
 instrukcji niestandardowych w swoim narzędziu - np. projekty w ChatGPT
-i Claude, Gemy w Gemini (od 17 listopada 2026 Google zamienia je
-na Skille). Przykład z ChatGPT: pasek boczny -> „Projekty” ->
+i Claude, Gemy w Gemini. Przykład z ChatGPT: pasek boczny -> „Projekty” ->
 nowy projekt -> dodaj firma.md w plikach projektu - od tej pory każda
 rozmowa w tym projekcie zna Twoją firmę.
 Dokładna ścieżka zależy od wersji i planu narzędzia,

@@ -33,6 +33,12 @@ dependencies. English is the main language; the Polish edition lives in `pl/`
   `pl/szablony/` inside the skill.
 - `.claude-plugin/` - plugin + marketplace manifests.
 - `scripts/sync-skills.mjs` - copies guardrails and templates into the skills.
+- `scripts/check.mjs` - structural checks without a model (frontmatter,
+  paths, template headings, guardrail references, one copy block per
+  USE-ANYWHERE.md, version). CI runs it with `sync-skills.mjs --check`
+  (`.github/workflows/check.yml`). Maintainer tooling only: nothing a user
+  runs.
+- `evals/README.md` - behavior scenarios per skill, run by hand with a model.
 
 ## Rules
 
@@ -51,7 +57,8 @@ dependencies. English is the main language; the Polish edition lives in `pl/`
   the interview or the guardrails in one language should be carried to the
   other, unless it is language-specific.
 - Each USE-ANYWHERE.md must work standalone - never move its guardrails into
-  a referenced file.
+  a referenced file. The whole prompt stays inside one 4-backtick code block
+  (one copy button on GitHub); no other code block in that file.
 - Edit guardrails and templates only at their source (`guardrails/`,
   `templates/`, `pl/guardrails/`, `pl/szablony/`), never the copies under
   `skills/*/references/` or `skills/*/assets/`. Then run
@@ -67,6 +74,10 @@ dependencies. English is the main language; the Polish edition lives in `pl/`
 - Bump the version in `.claude-plugin/plugin.json` and add a CHANGELOG entry
   on every release.
 - Validate after manifest or skill changes: `claude plugin validate .`
+- Before every commit: `node scripts/sync-skills.mjs --check` and
+  `node scripts/check.mjs`. Renaming a template heading or a guardrail on
+  purpose means updating the lists at the top of `check.mjs` in the same
+  commit.
 
 ## Attribution
 
