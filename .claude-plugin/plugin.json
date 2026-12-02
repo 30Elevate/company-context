@@ -1,8 +1,8 @@
 {
   "name": "company-context",
   "displayName": "company-context.md",
-  "version": "0.3.1",
-  "description": "Interview that builds company-context.md - a business-context file for any AI tool or agent. One question at a time, template-based, for small businesses, agencies, SaaS teams and solo consultants. English and Polish.",
+  "version": "0.3.2",
+  "description": "After installing, type \"Build my company context\". Claude interviews you one question at a time and writes company-context.md, a business-context file for any AI tool: what you do, the facts AI may use, how you talk and your boundaries. English and Polish.",
   "author": {
     "name": "30Elevate",
     "url": "https://30elevate.com"

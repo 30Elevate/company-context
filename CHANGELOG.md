@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2 - 2026-12-02
+
+- The plugin description in the directory listing now starts with what to type after installing: "Build my company context".
+
 ## 0.3.1 - 2026-12-02
 
 The interview and the guardrails are unchanged.
