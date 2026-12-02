@@ -1,7 +1,6 @@
 ---
 name: company-context-pl
-description: "Polish edition: interview that builds firma.md, a business-context file for ChatGPT, Claude, Gemini or Copilot, one question at a time. Use when the user writes in Polish about firma.md, 'plik kontekstowy firmy', 'ustaw AI pod moją firmę', 'wywiad do firma.md' or 'zaktualizuj firma.md'. Other languages: company-context."
-allowed-tools: Read, Write, Edit
+description: "Polish edition: interview that builds firma.md, a business-context file for ChatGPT, Claude, Gemini or Copilot, one question at a time. Use when the user writes in Polish about firma.md, 'plik kontekstowy firmy', 'ustaw AI pod moją firmę', 'żeby AI znało moją firmę', 'AI pisze ogólniki', 'głos marki', 'wywiad do firma.md' or 'zaktualizuj firma.md'. Other languages: company-context."
 ---
 
 # Wywiad: firma.md

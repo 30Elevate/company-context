@@ -7,7 +7,7 @@
 > guardrail (one question at a time, no personal data in the file, no
 > promises of results).
 
-The plugin (see `README.md`) gives Claude Code and Cowork users the
+The plugin (see `README.md`) gives users of Claude Code and the Claude desktop app (Cowork) the
 `/company-context:company-context` command. But the method is just a prompt. It
 works in **any** assistant: ChatGPT, Gemini, Claude.ai, Copilot, or a local
 model.
@@ -176,7 +176,8 @@ in every tool and on every plan: **paste the file's content at the start of
 a new chat**. Add one line, such as "Here is my company's context - stick to
 it in your answers."
 The user's tool may have projects or custom instructions. Examples are
-projects in ChatGPT or Claude, and Gems in Gemini. If so, suggest adding
+projects in ChatGPT or Claude, and a skill with the file attached in
+Gemini. If so, suggest adding
 the file there, so they do not paste it every time. Do not give menu paths
 from memory. Ask the user to check the exact menu path in their version of
 the tool, because interfaces change.
@@ -196,4 +197,4 @@ at https://github.com/30Elevate/company-context/tree/main/roles.
 - Ready-made templates to fill in by hand (no interview): the `templates/`
   folder in this repo. Variants for B2B services, e-commerce, SaaS and solo
   consultants.
-- Claude Code and Cowork users: plugin installation is in `README.md`.
+- Claude Code and Claude desktop app (Cowork) users: plugin installation is in `README.md`.

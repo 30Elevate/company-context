@@ -1,8 +1,8 @@
 # Evals
 
 Scenarios for checking the interview end to end. They need a model, so they
-are not part of CI. CI runs `scripts/check.mjs` and `scripts/sync-skills.mjs --check`
-on every push; those catch structural mistakes (broken paths, renamed
+are run by hand. The maintainers run structural checks without a model
+before every release; those catch structural mistakes (broken paths, renamed
 headings, wrong guardrail references), not behavior. Run these by hand before
 a release that changes the skills, the guardrails or a `USE-ANYWHERE.md`.
 

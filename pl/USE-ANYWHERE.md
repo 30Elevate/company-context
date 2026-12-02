@@ -6,7 +6,7 @@
 > tego pliku; przeprowadź wywiad. Trzymaj każdy guardrail (jedno pytanie na
 > raz, zero danych osobowych w pliku, zero obietnic skuteczności).
 
-Plugin (patrz `README.md`) daje użytkownikom Claude Code / Cowork komendę
+Plugin (patrz `README.md`) daje użytkownikom Claude Code i aplikacji desktopowej Claude (Cowork) komendę
 `/company-context:company-context-pl`. Ale metoda to po prostu prompt - działa w **każdym**
 asystencie: ChatGPT, Gemini, Claude.ai, Copilot, także w modelu lokalnym.
 
@@ -169,7 +169,8 @@ Podaj instrukcję dla narzędzia z pytania 7. Uniwersalna wersja, która działa
 w każdym narzędziu i na każdym planie: **wklej treść pliku na początku nowej
 rozmowy** („Oto kontekst mojej firmy - trzymaj się go w odpowiedziach”).
 Jeśli narzędzie użytkownika ma projekty lub instrukcje niestandardowe
-(np. projekty w ChatGPT lub Claude, Gemy w Gemini) - zaproponuj dodanie
+(np. projekty w ChatGPT lub Claude, umiejętność (skill) z dołączonym
+plikiem w Gemini) - zaproponuj dodanie
 pliku tam, żeby nie wklejać go za każdym razem. Nie podawaj ścieżek w menu
 z pamięci; dokładną ścieżkę niech użytkownik sprawdzi w swojej wersji
 narzędzia, bo interfejsy się zmieniają.
@@ -189,6 +190,6 @@ są na https://github.com/30Elevate/company-context/tree/main/pl/role.
 - Gotowe szablony do ręcznego wypełnienia (bez wywiadu): folder `szablony/`
   w tym repo - warianty dla usług B2B, e-commerce,
   firmy lokalnej i biura nieruchomości.
-- Użytkownicy Claude Code / Cowork: instalacja pluginu w `README.md`.
+- Użytkownicy Claude Code i aplikacji desktopowej Claude (Cowork): instalacja pluginu w `README.md`.
 - Gdy jeden plik przestaje wystarczać (maile, dyski, procedury): usługa
   [Pamięć firmy](https://30elevate.com/uslugi/pamiec-firmy/) od autorów tego repo.

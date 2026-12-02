@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.1 - 2026-12-02
+
+The interview and the guardrails are unchanged.
+
+- Skill descriptions name more of the ways people ask for this: "teach Claude about my company", "the AI sounds generic", brand voice and rules; in Polish „żeby AI znało moją firmę”, „AI pisze ogólniki”, „głos marki”.
+- Gemini: the setup hint now says a skill with the file attached, because Google is replacing Gems with skills (personal accounts lose Gems on 17 December 2026).
+- "Cowork" is now "the Claude desktop app (Cowork)", to match how Anthropic's plugin documentation names it.
+- The skills no longer pre-approve the Write and Edit tools (`allowed-tools` removed). In Claude Code the assistant now asks before it saves a file.
+- The repository holds only what the plugin needs to run: the maintainer scripts and the CI workflow moved out, and the guidance for contributors is now `CONTRIBUTING.md`.
+- Plugin icon: a clean 512 px render, 246 KB instead of 829 KB.
+
 ## 0.3.0 - 2026-11-03
 
 - The guardrails now say what 0.2.2 promised: the interview starts in the language the user wrote in. Before, `GUARDRAILS.md` (the file the skills read) still said "start in English".

@@ -4,7 +4,6 @@
 
 **One file that stops AI from guessing how your business works.**
 
-[![check](https://github.com/30Elevate/company-context/actions/workflows/check.yml/badge.svg)](https://github.com/30Elevate/company-context/actions/workflows/check.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3B82F6)](LICENSE)
 [![Works with](https://img.shields.io/badge/works_with-ChatGPT_%C2%B7_Claude_%C2%B7_Gemini_%C2%B7_Copilot-0F172A)](#how-to-attach-the-file)
 [![Po polsku](https://img.shields.io/badge/po_polsku-pl%2F-3B82F6)](pl/)
@@ -111,7 +110,7 @@ instruction from "Try it now" at the top of this page.
 
 **C. Install the skill in your agent (for technical users)**
 
-Claude Code and Cowork, as a plugin:
+Claude Code and the Claude desktop app (Cowork), as a plugin:
 ```
 /plugin marketplace add 30Elevate/company-context
 /plugin install company-context@company-context
@@ -188,7 +187,7 @@ with a line like "This is my company's context. Stick to it in your answers."
 
 More convenient (no pasting every time): add the file to a project or to
 custom instructions in your tool. Examples: Projects in ChatGPT and Claude,
-Gems in Gemini. Menu paths depend on the version and plan of your tool, and they change
+a skill with the file attached in Gemini. Menu paths depend on the version and plan of your tool, and they change
 faster than this README, so check yours.
 
 ## Check that it works

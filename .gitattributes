@@ -1,2 +1,0 @@
-# Helper scripts for maintainers are not part of the skills; keep them out of GitHub language stats.
-scripts/** linguist-detectable=false

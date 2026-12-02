@@ -1,7 +1,7 @@
 {
   "name": "company-context",
   "displayName": "company-context.md",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Interview that builds company-context.md - a business-context file for any AI tool or agent. One question at a time, template-based, for small businesses, agencies, SaaS teams and solo consultants. English and Polish.",
   "author": {
     "name": "30Elevate",

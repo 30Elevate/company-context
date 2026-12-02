@@ -1,7 +1,6 @@
 ---
 name: company-context
-description: "Interview that builds company-context.md, a business-context file for ChatGPT, Claude, Gemini or Copilot: one question at a time, fills a template, never overwrites silently. Use when someone wants their AI to know their company, says 'set up AI for my business', or mentions company-context.md, including updating it. Polish business that wants firma.md: use company-context-pl."
-allowed-tools: Read, Write, Edit
+description: "Interview that builds company-context.md, a business-context file for ChatGPT, Claude, Gemini or Copilot: one question at a time, fills a template, never overwrites silently. Use when someone wants AI to know their company, offer, brand voice or rules; says 'set up AI for my business', 'teach Claude about my company' or 'the AI sounds generic'; or mentions company-context.md, including updating it. Polish business that wants firma.md: use company-context-pl."
 ---
 
 # Interview: company-context.md

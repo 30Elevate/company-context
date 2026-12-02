@@ -1,6 +1,6 @@
-# AGENTS.md
+# Contributing
 
-Instructions for coding agents working in this repository.
+Instructions for people and coding agents working in this repository.
 
 ## What this repo is
 
@@ -16,7 +16,7 @@ dependencies. English is the main language; the Polish edition lives in `pl/`
 - `templates/` - four fill-in template variants (B2B services, e-commerce,
   SaaS, solo consultant). Shared section skeleton; only the examples differ.
 - `skills/company-context/SKILL.md` - the English interview as an Agent Skill
-  (Claude Code / Cowork plugin, Codex, Gemini CLI and others). Runs in the
+  (Claude plugin, Codex, Gemini CLI and others). Runs in the
   user's language. Its `references/` and `assets/` folders hold copies of the
   guardrails and templates, so the skill works when installed on its own.
 - `USE-ANYWHERE.md` - the same interview as one portable prompt for any AI
@@ -32,12 +32,6 @@ dependencies. English is the main language; the Polish edition lives in `pl/`
   `skills/company-context-pl/SKILL.md`, with copies of `pl/guardrails/` and
   `pl/szablony/` inside the skill.
 - `.claude-plugin/` - plugin + marketplace manifests.
-- `scripts/sync-skills.mjs` - copies guardrails and templates into the skills.
-- `scripts/check.mjs` - structural checks without a model (frontmatter,
-  paths, template headings, guardrail references, one copy block per
-  USE-ANYWHERE.md, version). CI runs it with `sync-skills.mjs --check`
-  (`.github/workflows/check.yml`). Maintainer tooling only: nothing a user
-  runs.
 - `evals/README.md` - behavior scenarios per skill, run by hand with a model.
 
 ## Rules
@@ -61,8 +55,8 @@ dependencies. English is the main language; the Polish edition lives in `pl/`
   (one copy button on GitHub); no other code block in that file.
 - Edit guardrails and templates only at their source (`guardrails/`,
   `templates/`, `pl/guardrails/`, `pl/szablony/`), never the copies under
-  `skills/*/references/` or `skills/*/assets/`. Then run
-  `node scripts/sync-skills.mjs`. `--check` fails if any copy is out of date.
+  `skills/*/references/` or `skills/*/assets/`, and carry the same change
+  into every copy. The copies must stay identical to their source.
 - Generated context files must contain instructions for the MODEL only; rules
   for humans (what not to paste into a chat) go in conversation or README,
   never into the generated file.
@@ -74,10 +68,10 @@ dependencies. English is the main language; the Polish edition lives in `pl/`
 - Bump the version in `.claude-plugin/plugin.json` and add a CHANGELOG entry
   on every release.
 - Validate after manifest or skill changes: `claude plugin validate .`
-- Before every commit: `node scripts/sync-skills.mjs --check` and
-  `node scripts/check.mjs`. Renaming a template heading or a guardrail on
-  purpose means updating the lists at the top of `check.mjs` in the same
-  commit.
+- The maintainers run structural checks before every release (frontmatter,
+  paths, template headings, guardrail references, identical copies, one copy
+  block per USE-ANYWHERE.md, version). The repository itself holds no
+  scripts: only what the plugin needs to run.
 
 ## Attribution
 

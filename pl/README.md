@@ -4,7 +4,6 @@
 
 **Jeden plik, po którym AI przestaje zgadywać, jak działa Twoja firma.**
 
-[![check](https://github.com/30Elevate/company-context/actions/workflows/check.yml/badge.svg)](https://github.com/30Elevate/company-context/actions/workflows/check.yml)
 [![Licencja: MIT](https://img.shields.io/badge/licencja-MIT-3B82F6)](../LICENSE)
 [![Po polsku](https://img.shields.io/badge/j%C4%99zyk-polski-3B82F6)](#)
 [![Działa z](https://img.shields.io/badge/dzia%C5%82a_z-ChatGPT_%C2%B7_Claude_%C2%B7_Gemini_%C2%B7_Copilot-0F172A)](#jak-podpi%C4%85%C4%87-plik)
@@ -115,7 +114,7 @@ z odpowiedzi gotowy plik. Działa w ChatGPT, Claude, Gemini i Copilot.
 Jeszcze prościej: jeśli Twój asystent ma dostęp do internetu, wklej mu
 jedno zdanie z „Wypróbuj od razu” na górze tej strony.
 
-**C. Plugin do Claude Code / Cowork (dla technicznych)**
+**C. Plugin do Claude Code i aplikacji desktopowej Claude (Cowork) - dla technicznych**
 Jeśli nie wiesz, czym jest Claude Code - wybierz ścieżkę A albo B,
 niczego nie tracisz.
 ```
@@ -191,7 +190,7 @@ w odpowiedziach”.
 
 Wygodniej (bez wklejania za każdym razem): dodaj plik do projektu albo
 instrukcji niestandardowych w swoim narzędziu - np. projekty w ChatGPT
-i Claude, Gemy w Gemini. Przykład z ChatGPT: pasek boczny -> „Projekty” ->
+i Claude, umiejętność (skill) z dołączonym plikiem w Gemini. Przykład z ChatGPT: pasek boczny -> „Projekty” ->
 nowy projekt -> dodaj firma.md w plikach projektu - od tej pory każda
 rozmowa w tym projekcie zna Twoją firmę.
 Dokładna ścieżka zależy od wersji i planu narzędzia,
