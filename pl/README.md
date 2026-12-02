@@ -114,6 +114,9 @@ z odpowiedzi gotowy plik. Działa w ChatGPT, Claude, Gemini i Copilot.
 Jeszcze prościej: jeśli Twój asystent ma dostęp do internetu, wklej mu
 jedno zdanie z „Wypróbuj od razu” na górze tej strony.
 
+**Używasz Claude?** Dodaj company-context jednym kliknięciem z [katalogu wtyczek Claude](https://claude.ai/customize/plugins/id/9a890dcf-99bd-4c01-b456-c80adcaaefe6%40anthropic-plugin-directory?via=directory),
+a potem napisz w nowej rozmowie „Ustaw AI pod moją firmę”.
+
 **C. Plugin do Claude Code i aplikacji desktopowej Claude (Cowork) - dla technicznych**
 Jeśli nie wiesz, czym jest Claude Code - wybierz ścieżkę A albo B,
 niczego nie tracisz.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.3 - 2026-12-02
+
+- README (English and Polish): a link to the plugin in the Claude plugin directory, for a one-click install in Claude.
+
 ## 0.3.2 - 2026-12-02
 
 - The plugin description in the directory listing now starts with what to type after installing: "Build my company context".

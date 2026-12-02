@@ -1,7 +1,7 @@
 {
   "name": "company-context",
   "displayName": "company-context.md",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "After installing, type \"Build my company context\". Claude interviews you one question at a time and writes company-context.md, a business-context file for any AI tool: what you do, the facts AI may use, how you talk and your boundaries. English and Polish.",
   "author": {
     "name": "30Elevate",

@@ -108,6 +108,9 @@ ChatGPT, Claude, Gemini and Copilot, and it follows your language. Even
 simpler: if your assistant can browse the web, paste the one-line
 instruction from "Try it now" at the top of this page.
 
+**Using Claude?** Add company-context from the [Claude plugin directory](https://claude.ai/customize/plugins/id/9a890dcf-99bd-4c01-b456-c80adcaaefe6%40anthropic-plugin-directory?via=directory) in one click,
+then start a new chat and type "Build my company context".
+
 **C. Install the skill in your agent (for technical users)**
 
 Claude Code and the Claude desktop app (Cowork), as a plugin:
